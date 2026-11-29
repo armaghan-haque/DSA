@@ -25,11 +25,23 @@
 // console.log(arr[1][0][1]); // 6
 
 // updating element
+// let arr = [
+//     [10, 20],
+//     [30, 40]
+// ];
+
+// arr[0][1] = 100;
+
+// console.log(arr);
+
 let arr = [
-    [10, 20],
-    [30, 40]
+    [10, 20, 30],
+    [40, 50, 60],
+    [70, 80, 90]
 ];
 
-arr[0][1] = 100;
-
-console.log(arr);
+for (let i = 0; i < arr.length; i++) {
+    for (let j = 0; j < arr[i].length; j++) {
+        console.log(arr[i][j]);
+    }
+}
