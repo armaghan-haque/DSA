@@ -14,12 +14,22 @@
 
 // palindrome
 
-let str = "madam";
+// let str = "madam";
 
-let reverse = str.split("").reverse().join("");
+// let reverse = str.split("").reverse().join("");
 
-if (str === reverse) {
-    console.log("Palindrome");
-} else {
-    console.log("Not Palindrome");
-}
+// if (str === reverse) {
+//     console.log("Palindrome");
+// } else {
+//     console.log("Not Palindrome");
+// }
+
+// You cannot directly change a character in a string.
+
+
+
+let str = "Hello";
+
+str[0] = "Y";
+
+console.log(str); // Hello
