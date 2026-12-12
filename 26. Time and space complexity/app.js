@@ -25,8 +25,11 @@
 
 //O(n) — Linear
 
-function printArray(arr) {
-    for (let i = 0; i < arr.length; i++) {
-        console.log(arr[i]);
-    }
-}
+// function printArray(arr) {
+//     for (let i = 0; i < arr.length; i++) {
+//         console.log(arr[i]);
+//     }
+// }
+
+// O(n log n) — Linearithmic
+arr.sort((a, b) => a - b);
