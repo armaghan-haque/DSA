@@ -34,7 +34,7 @@
 // O(n log n) — Linearithmic
 // arr.sort((a, b) => a - b);
 
-//O(n²) — Quadratic
+
 
 function printPairs(arr) {
     for (let i = 0; i < arr.length; i++) {
