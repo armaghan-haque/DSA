@@ -34,12 +34,20 @@
 // O(n log n) — Linearithmic
 // arr.sort((a, b) => a - b);
 
+//O(n²) — Quadratic
 
+// function printPairs(arr) {
+//     for (let i = 0; i < arr.length; i++) {
+//         for (let j = 0; j < arr.length; j++) {
+//             console.log(arr[i], arr[j]);
+//         }
+//     }
+// }
 
-function printPairs(arr) {
-    for (let i = 0; i < arr.length; i++) {
-        for (let j = 0; j < arr.length; j++) {
-            console.log(arr[i], arr[j]);
-        }
-    }
+//O(2ⁿ) — Exponential
+function fibonacci(n) {
+    if (n <= 1) return n;
+
+    return fibonacci(n - 1) +
+           fibonacci(n - 2);
 }
