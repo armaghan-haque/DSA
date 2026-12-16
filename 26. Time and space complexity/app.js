@@ -45,9 +45,20 @@
 // }
 
 //O(2ⁿ) — Exponential
-function fibonacci(n) {
-    if (n <= 1) return n;
+// function fibonacci(n) {
+// //     if (n <= 1) return n;
 
-    return fibonacci(n - 1) +
-           fibonacci(n - 2);
+// //     return fibonacci(n - 1) +
+// //            fibonacci(n - 2);
+// // }
+
+//O(1) space
+function sum(arr) {
+    let total = 0;
+
+    for (let i = 0; i < arr.length; i++) {
+        total += arr[i];
+    }
+
+    return total;
 }
