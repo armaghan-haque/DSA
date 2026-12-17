@@ -53,12 +53,23 @@
 // // }
 
 //O(1) space
-function sum(arr) {
-    let total = 0;
+// function sum(arr) {
+//     let total = 0;
+
+//     for (let i = 0; i < arr.length; i++) {
+//         total += arr[i];
+//     }
+
+//     return total;
+// }
+
+// O(n) space
+function doubleArray(arr) {
+    let result = [];
 
     for (let i = 0; i < arr.length; i++) {
-        total += arr[i];
+        result.push(arr[i] * 2);
     }
 
-    return total;
+    return result;
 }
