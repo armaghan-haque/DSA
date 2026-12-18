@@ -64,12 +64,12 @@
 // }
 
 // O(n) space
-function doubleArray(arr) {
-    let result = [];
+// function doubleArray(arr) {
+//     let result = [];
 
-    for (let i = 0; i < arr.length; i++) {
-        result.push(arr[i] * 2);
-    }
+//     for (let i = 0; i < arr.length; i++) {
+//         result.push(arr[i] * 2);
+//     }
 
-    return result;
-}
+//     return result;
+// }
