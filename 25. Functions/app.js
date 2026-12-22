@@ -25,10 +25,10 @@ const multiply = function(a, b) {
   return a * b;
 };
 
-const multiply = (a, b) => a * b;
+// const multiply = (a, b) => a * b;
 
-function sayHello() {
-  return "Hello World";
-}
+// function sayHello() {
+//   return "Hello World";
+// }
 
-let text = sayHello();
+// let text = sayHello();
